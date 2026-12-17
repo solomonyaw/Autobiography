@@ -915,6 +915,11 @@ h4 {
   gap: 18px;
 }
 
+.projects-grid--six {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
 .project-card {
   display: flex;
   flex-direction: column;
@@ -954,6 +959,36 @@ h4 {
 
 .project-card:hover .project-media img {
   transform: scale(1.04);
+}
+
+.project-media--contain {
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.project-media--contain img {
+  object-fit: contain;
+}
+
+.project-media--dark-contain {
+  background: #050d1a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px;
+}
+
+.project-media--dark-contain img {
+  object-fit: contain;
+}
+
+.project-media--portrait img {
+  object-fit: cover;
+  object-position: center 18%;
 }
 
 .project-media--emblem {
@@ -1103,6 +1138,28 @@ h4 {
 .book-card:hover {
   transform: translateY(-5px);
   border-color: var(--gold-400);
+}
+
+.book-cover-img-frame {
+  position: relative;
+  display: block;
+  aspect-ratio: 2 / 3;
+  border-radius: 3px 8px 8px 3px;
+  overflow: hidden;
+  margin-bottom: 16px;
+  background: var(--navy-900);
+  box-shadow: 10px 14px 26px -10px rgba(0, 0, 0, 0.55);
+}
+
+.book-cover-img-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 360ms var(--ease-out);
+}
+
+.book-card:hover .book-cover-img-frame img {
+  transform: scale(1.03);
 }
 
 /* Bespoke Editorial Book Cover Placeholders */

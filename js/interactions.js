@@ -125,37 +125,43 @@
       kicker: "Volume I · Systems & Development",
       title: "A Better Africa: Using Buckminster Fuller's Ideas to Solve Today's African Problems",
       summary: "Applies Buckminster Fuller's principles of synergetics, ephemeralization, and comprehensive anticipatory design science to infrastructure, commerce, and socio-economic transformation across Africa.",
-      meta: "Author: Solomon Yaw Adeklo · Theme: Design Science & African Development"
+      meta: "Author: Solomon Yaw Adeklo · Theme: Design Science & African Development",
+      pdfUrl: "https://github.com/solomonyaw/A-Better-Africa-Using-Buckminster-Fuller-s-Ideas-to-Solve-Today-s-African-Problems/blob/main/A%20Better%20Africa%20Using%20Buckminster%20Fuller%E2%80%99s%20Ideas%20to%20Solve%20Today%E2%80%99s%20African%20Problems.pdf"
     },
     "book-2": {
       kicker: "Volume II · Theology & Purpose",
       title: "The Original Blueprint: God's Divine Plan for Marriage, Dominion, and Redemption",
       summary: "Explores foundational biblical principles surrounding covenant marriage, stewardship, spiritual dominion, and redemption within human history.",
-      meta: "Author: Solomon Yaw Adeklo · Theme: Biblical Theology & Stewardship"
+      meta: "Author: Solomon Yaw Adeklo · Theme: Biblical Theology & Stewardship",
+      pdfUrl: "https://github.com/solomonyaw/YahwehMusic/blob/main/The%20Original%20Blueprint%20-%20God%E2%80%99s%20Divine%20Plan%20for%20Marriage%2C%20Dominion%2C%20and%20Redemption.pdf"
     },
     "book-3": {
       kicker: "Volume III · Faith & Society",
-      title: "The Wealth of Laodicea",
+      title: "The Wealth of Laodicea — Rich Yet Spiritually Bankrupt",
       summary: "Examines the tension between material affluence and spiritual vitality, drawing lessons for contemporary faith communities and ethical stewardship.",
-      meta: "Author: Solomon Yaw Adeklo · Theme: Faith, Wealth & Discernment"
+      meta: "Author: Solomon Yaw Adeklo · Theme: Faith, Wealth & Discernment",
+      pdfUrl: "https://github.com/solomonyaw/YahwehMusic/blob/main/The%20Wealth%20of%20Laodicea%20-%20Rich%20Yet%20Spiritually%20Bankrupt.pdf"
     },
     "book-4": {
       kicker: "Volume IV · Historical Inquiry",
       title: "A Comprehensive and Balanced History of the Transatlantic Slave Trade",
-      summary: "A measured historical study seeking clarity, context, and balanced documentation across the complex global history of the transatlantic slave trade.",
-      meta: "Author: Solomon Yaw Adeklo · Theme: History & Global Perspectives"
+      summary: "A measured historical study examining origins, resistance, racism, African participation, and enduring lessons for the modern world.",
+      meta: "Author: Solomon Yaw Adeklo · Theme: History & Global Perspectives",
+      pdfUrl: "https://github.com/solomonyaw/A-comprehensive-Balanced-History---The-Transatlantic-Slave-Trade/blob/main/A%20comprehensive%20%26%20Balanced%20History%20-%20The%20Transatlantic%20Slave%20Trade.pdf"
     },
     "book-5": {
       kicker: "Volume V · Sports Innovation",
       title: "Modernizing the Football Industry: Using Buckminster Fuller's Ideas to Innovate African Sports",
       summary: "Reimagines African football administration, talent development, stadium economics, and broadcast ecosystems through design science and systems thinking.",
-      meta: "Author: Solomon Yaw Adeklo · Theme: African Sports & Systems Engineering"
+      meta: "Author: Solomon Yaw Adeklo · Theme: African Sports & Systems Engineering",
+      pdfUrl: "https://github.com/solomonyaw/How-to-Modernize-the-Football-and-Sports-Industry-in-Africa-Ghana-Using-Buckminster-Fuller-s-Ideas/blob/main/How%20to%20Modernize%20the%20Football%20and%20Sports%20Industry%20in%20Africa%20Using%20Buckminster%20Fuller%E2%80%99s%20Ideas%20(Autosaved).pdf"
     },
     "book-6": {
       kicker: "Volume VI · Cinema & Technology",
       title: "Modernizing Ghana's Film Industry: A Scientific and Technological Blueprint for Cinema",
       summary: "Outlines a practical scientific, production, and digital distribution blueprint to elevate Ghanaian filmmaking to global competitiveness.",
-      meta: "Author: Solomon Yaw Adeklo · Theme: Creative Technology & Cinema"
+      meta: "Author: Solomon Yaw Adeklo · Theme: Creative Technology & Cinema",
+      pdfUrl: "https://github.com/solomonyaw/Modernizing-Ghana-s-Film-Industry-A-Scientific-and-Technological-Blueprint-/blob/main/Modernizing%20Ghana%E2%80%99s%20Film%20Industry-%20A%20Scientific%20and%20Technological%20Blueprint.pdf"
     }
   };
 
@@ -165,6 +171,7 @@
     const titleEl = document.getElementById("book-modal-title");
     const summaryEl = document.getElementById("book-modal-summary");
     const metaEl = document.getElementById("book-modal-meta");
+    const pdfEl = document.getElementById("book-modal-pdf");
     const closeBtn = bookModal.querySelector(".modal-close");
 
     const closeModal = () => {
@@ -182,6 +189,7 @@
         if (titleEl) titleEl.textContent = book.title;
         if (summaryEl) summaryEl.textContent = book.summary;
         if (metaEl) metaEl.textContent = book.meta;
+        if (pdfEl) pdfEl.setAttribute("href", book.pdfUrl);
 
         bookModal.classList.add("is-open");
         bookModal.setAttribute("aria-hidden", "false");
