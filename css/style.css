@@ -653,8 +653,8 @@ h4 {
 
 .book-3d {
   position: relative;
-  width: 310px;
-  aspect-ratio: 5 / 7;
+  width: 300px;
+  aspect-ratio: 2 / 3;
   transform-style: preserve-3d;
   transform: rotateY(-22deg) rotateX(4deg);
   transition: transform 420ms var(--ease-out);
@@ -748,7 +748,7 @@ h4 {
   bottom: 6px;
   right: 0;
   width: 42px;
-  transform: rotateY(90deg) translateZ(calc(310px - 22px));
+  transform: rotateY(90deg) translateZ(calc(300px - 22px));
   background: repeating-linear-gradient(
     90deg,
     #f6f2e8 0px,
